@@ -10,3 +10,6 @@ Zig curated picks like articles, blogs, source code
 ## Strings
 - [Working with Strings in Zig: A Comprehensive Guide - Peter
   Mbanugo](https://pmbanugo.me/blog/zig-working-with-strings)
+
+# Blogs
+- [Axel Magnuson](https://www.axelmagn.com/)
