@@ -1,4 +1,4 @@
-# zig-picks
+# Zig Picks
 Zig curated picks like articles, blogs, source code
 
 # Concepts
